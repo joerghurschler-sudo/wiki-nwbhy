@@ -41,6 +41,8 @@ Theoretischer Rahmen, Schlüsselbegriffe, Thesen
 - [[ai-training-data-supply-chain]] — Ein $10B-Anbieter trainiert alle grossen Labs
 - [[functional-emotions]] — KI spiegelt Verhaltensmuster, nicht echte Emotionen
 - [[strategic-forgetting]] — Was Systeme wählen zu vergessen
+- [[geo]] — Generative Engine Optimization: Content für KI-Zitierung
+- [[machine-readable-optimization]] — MRO: Content ohne Menschen, nur für Maschinen
 
 ### [[index/research|Recherche]]
 Vorstudien, InternetArchäologie-Funde, visuellen Parallelen
