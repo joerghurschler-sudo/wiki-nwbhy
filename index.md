@@ -33,6 +33,7 @@ Theoretischer Rahmen, Schlüsselbegriffe, Thesen
 - [[resilienz-statt-reichweite]] — Überlebensfähigkeit statt Nutzerzahlen
 - [[widerstand-raum-typologie]] — Drei Modi: Infrastruktur-Bau, Zirkumvention, Plattform-Migration
 - [[ghost-infrastructure]] — Unsichtbare Schatten-Infrastruktur
+- [[desire-and-avatar]] — Desire als Effekt des Systems, Becoming Avatar (Harrell, Rehak), Jouissance vs Pleasure, Uncanny als Maschinentheorie
 - [[techno-feudalism]] — Plattformen als neo-feudale Güter
 - [[cultural-palanterism]] — Tolkien für Imperiums-Argumente
 - [[ur-faschismus-eco]] — Ecos 14 Merkmale
@@ -75,6 +76,7 @@ Die InternetExplorer-Recherche (Phase I-VI, 2026) bildet die empirische Basis:
 
 ## Letzte Änderungen
 
+- 2026-04-15: desire-and-avatar.md hinzugefügt — Westworld-Theorem, Becoming Avatar (Harrell/Rehak), Jouissance vs Pleasure, Uncanny als Maschinentheorie
 - 2026-04-14: Wiki erstellt
 - 2026-04-14: Migros-Ideation eingereicht
 - 2026-04-14: Phase VI China-Sprint läuft
